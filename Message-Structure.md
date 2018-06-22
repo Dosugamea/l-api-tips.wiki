@@ -1,6 +1,3 @@
-# Message Structure
-Memo of Message.<br><br>
-
 ## Base(Text Type)
 |Key|Value|Note|
 |:---:|:---:|:---:|
