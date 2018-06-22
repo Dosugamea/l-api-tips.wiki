@@ -1,6 +1,6 @@
 Sometimes administrators regulate your account.
 The best workaround is don't use api or don't be bad user like kicker.
-If you want to avoid it with using api, please see below list.
+If you want to avoid it but want to use api too, please see below list.
 
 ## Rules
 * Talk Regulatory
@@ -16,7 +16,7 @@ If you want to avoid it with using api, please see below list.
    - Happen when you made a too many comments in a time.
 
 ## If got Regulatory
-It can login, but some features can't use.  
+It can login, but some features can't use.
 For example, Talk Regulatory, Messages are undelivered.  
 Usually take a from 3 days to 1 week to get unban.(maybe)  
 If banned for more than 1 week, you will have to recreate an account.
