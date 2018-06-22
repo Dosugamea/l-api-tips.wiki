@@ -1,6 +1,3 @@
-# Group Structure
-Memo of Group.<br><br>
-
 ## Base(getGroup)
 |Key|Value|Note|
 |:---:|:---:|:---:|
