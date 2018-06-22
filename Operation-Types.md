@@ -1,8 +1,5 @@
-# OperationTypes
-Memo of LINE operations.
-
 ## 0:END_OF_OPERATION
- Operation End
+Operation End (No parameters)
  
 ## 2:NOTIFIED_UPDATE_PROFILE
 When Friend Profile Updated.
@@ -147,11 +144,45 @@ Happen when someone kickouted in group that you joined.
 |param3|||
 |message|||
 
-20:CREATE_ROOM<br>
-21:INVITE_INTO_ROOM<br>
-22:NOTIFIED_INVITE_INTO_ROOM<br>
-23:LEAVE_ROOM<br>
-24:NOTIFIED_LEAVE_ROOM
+## 20:CREATE_ROOM
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 21:INVITE_INTO_ROOM
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 22:NOTIFIED_INVITE_INTO_ROOM
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 23:LEAVE_ROOM
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 24:NOTIFIED_LEAVE_ROOM
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
 
 ## 25:SEND_MESSAGE
 Happen when Send Message.(by self)
@@ -184,10 +215,37 @@ Not verified but sometimes delay(?).
 |param3|'c' |c="Created", d="Deleted"|
 |message|None||
 
-31:CANCEL_INVITATION_GROUP<br>
-32:NOTIFIED_CANCEL_INVITATION_GROUP<br>
-34:REJECT_GROUP_INVITATION<br>
-35:NOTIFIED_REJECT_GROUP_INVITATION
+## 31:CANCEL_INVITATION_GROUP
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 32:NOTIFIED_CANCEL_INVITATION_GROUP
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 34:REJECT_GROUP_INVITATION
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 35:NOTIFIED_REJECT_GROUP_INVITATION
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
 
 ## 40:SEND_CHAT_CHECKED
 Happen when you read message.
@@ -199,9 +257,30 @@ Happen when you read message.
 |param3|'0' | ? |
 |message|None||
 
-41:SEND_CHAT_REMOVED<br>
-50:NOTIFIED_RECEIVED_CALL<br>
-51:CANCEL_CALL
+## 41:SEND_CHAT_REMOVED
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 50:NOTIFIED_RECEIVED_CALL
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+
+## 51:CANCEL_CALL
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
 
 ## 55:NOTIFIED_READ_MESSAGE
 Happen when someone read your message.
@@ -213,6 +292,26 @@ Happen when someone read your message.
 |param3|'7652603206585'| MessageID |
 |message|None||
 
-62:FRIEND_REQUEST_ACCEPTED<br>
-69:UPDATE_GROUPPREFERENCE<br>
-88:NOTIFIED_FRIEND_REQUEST
+## 62:FRIEND_REQUEST_ACCEPTED
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 69:UPDATE_GROUPPREFERENCE
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
+
+## 88:NOTIFIED_FRIEND_REQUEST
+| Type | Value | Note |
+|:---:|:-------:|:------:|
+|param1|||
+|param2|||
+|param3|||
+|message|||
