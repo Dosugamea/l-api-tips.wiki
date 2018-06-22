@@ -9,6 +9,9 @@
 |Jump to Message|メッセージに飛ぶ|line://nv/chatMsg?chatId=[groupID]&messageId=[MessageID]|
 |Share message|メッセージを共有する|line://msg/text/[URL_Encoded_Message]|
 |Open the open user's Timeline|開いたユーザーの<br/>タイムラインを開く|line://ch/1341209850|
+|Open CameraRoll(single)|送信画像選択画面を開く|line://nv/cameraRoll/single|
+|Open CameraRoll(multi)|送信画像選択画面を開く|line://nv/cameraRoll/multi|
+|Open Location Selector|位置情報送信画面を開く|line://nv/location|
 
 ## Note
   * Post ID
