@@ -24,3 +24,7 @@ This wiki summarize some (maybe) useful infos.
 * [Profile](https://github.com/Dosugamea/l-api-tips/wiki/Profile)
 * [Settings](https://github.com/Dosugamea/l-api-tips/wiki/Settings)
 * [OperationType](https://github.com/Dosugamea/l-api-tips/wiki/Operation-Types)
+
+## Page List of Others
+* [URLSchemes](https://github.com/Dosugamea/l-api-tips/wiki/URL-Schemes)
+* [AccountRegulatory](https://github.com/Dosugamea/l-api-tips/wiki/Account-Regulatory)
