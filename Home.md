@@ -7,11 +7,11 @@ This wiki summarize some (maybe) useful infos.
   - OpType 55 NOTIFIED_READ_MESSAGE can be used for it.
 * [Check who unsend message](https://github.com/Dosugamea/l-api-tips/wiki/Resend_Removed_Message)
   - OpType 65 NOTIFIED_DESTROY_MESSAGE can be used for it.
-* Custom Music Profile
+* [Custom Music Profile](https://github.com/Dosugamea/l-api-tips/wiki/Custom-MusicProfile)
   - Icon, Title, SubTitle, URL, MusicID can be changed.
-* Custom announce
+* [Custom Announce](https://github.com/Dosugamea/l-api-tips/wiki/Custom-Announce)
   - Icon, Title, URL, Lock, can be changed.
-* Custom music
+* [Custom Music](https://github.com/Dosugamea/l-api-tips/wiki/Custom-MusicObject)
   - Icon, Title, SubTitle, MusicID can be changed.
-* Message Footer
+* [Message Footer](https://github.com/Dosugamea/l-api-tips/wiki/Message-footer)
   - It can set Link,Text,and Icon.
