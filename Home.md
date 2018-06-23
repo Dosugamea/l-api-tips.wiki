@@ -15,3 +15,12 @@ This wiki summarize some (maybe) useful infos.
   - Icon, Title, SubTitle, MusicID can be changed.
 * [Message Footer](https://github.com/Dosugamea/l-api-tips/wiki/Message-footer)
   - It can set Link,Text,and Icon.
+
+## Page List of Structures
+* [Album](https://github.com/Dosugamea/l-api-tips/wiki/Album)
+* [Message](https://github.com/Dosugamea/l-api-tips/wiki/Message)
+* [Group](https://github.com/Dosugamea/l-api-tips/wiki/Group)
+* [Contact](https://github.com/Dosugamea/l-api-tips/wiki/Contact)
+* [Profile](https://github.com/Dosugamea/l-api-tips/wiki/Profile)
+* [Settings](https://github.com/Dosugamea/l-api-tips/wiki/Settings)
+* [OperationType](https://github.com/Dosugamea/l-api-tips/wiki/Operation-Types)
