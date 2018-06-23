@@ -21,8 +21,7 @@ TODO: take a screenshot
 	}
 	client.sendMessage(sendto, '', contentMetadata, 19)
 
-### Note
-Add to linepy/talk.py if you frequently use, this is useful.
+### Example of add to linepy/talk.py
 	@loggedIn
 	def sendMusic(self, to, musicid, title, artist, thumblink, link):
 		contentMetadata = {
