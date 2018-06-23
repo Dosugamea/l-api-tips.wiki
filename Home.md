@@ -28,3 +28,4 @@ This wiki summarize some (maybe) useful infos.
 ## Page List of Others
 * [URLSchemes](https://github.com/Dosugamea/l-api-tips/wiki/URL-Schemes)
 * [AccountRegulatory](https://github.com/Dosugamea/l-api-tips/wiki/Account-Regulatory)
+* [Various Infos](https://github.com/Dosugamea/l-api-tips/wiki/Various-Infos)
