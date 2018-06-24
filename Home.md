@@ -1,6 +1,6 @@
 Welcome to the l-api-tips wiki!  
-This wiki summarize some (maybe) useful infos.
-
+This wiki summarize some (maybe) useful infos.  
+Please make an issue or pullrequest if you wants to add/fix page.
 
 ## Page List by feature
 * [Check who read sent message](https://github.com/Dosugamea/l-api-tips/wiki/Send_who_read)
