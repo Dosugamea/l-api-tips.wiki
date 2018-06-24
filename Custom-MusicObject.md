@@ -1,5 +1,5 @@
 ### Image
-TODO: take a screenshot
+<img src="https://github.com/Dosugamea/l-api-tips/blob/master/Images/music.jpg?raw=true" width="300px">
 
 ### Example
 	client = LINE(token="INPUT_YOUR_TOKEN")
