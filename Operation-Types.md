@@ -1,3 +1,7 @@
+# List
+[0 END_OF_OPERATION](#0:END_OF_OPERATION)  
+[2:NOTIFIED_UPDATE_PROFILE](#2:NOTIFIED_UPDATE_PROFILE)
+
 ## 0:END_OF_OPERATION
 Operation End (No parameters)
  
@@ -9,7 +13,6 @@ When Friend Profile Updated.
 |param1|'u2268852ba9a80e13dXXXXXXXXXXXXXXX'|mid|
 |param2|'16'|?|
 |param3|'{}' |?|
-|message|None||
 
 ## 5:NOTIFIED_ADD_CONTACT
 Happen when Add as Contact.
@@ -19,7 +22,6 @@ Happen when Add as Contact.
 |param1|'u2268852ba9a80e13dXXXXXXXXXXXXXXX'|mid(Added User)|
 |param2|None||
 |param3|None||
-|message|None||
 
 ## 8:NOTIFIED_RECOMMEND_CONTACT
 Happen when Add as Contact.
@@ -29,7 +31,6 @@ Happen when Add as Contact.
 |param1|'u2268852ba9a80e13dXXXXXXXXXXXXXXX'|mid(Added User)|
 |param2|'0'|?|
 |param3|None||
-|message|None||
 
 ## 9:CREATE_GROUP
 Happen when Create Group(by self)
@@ -39,7 +40,6 @@ Happen when Create Group(by self)
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 10:UPDATE_GROUP
 Happen when Group Update(by self)
@@ -49,7 +49,6 @@ Happen when Group Update(by self)
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 11:NOTIFIED_UPDATE_GROUP
 Happen when Group Updated
@@ -59,7 +58,6 @@ Happen when Group Updated
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 12:INVITE_INTO_GROUP
 Happen when Invite anyone to group.(by self)
@@ -69,7 +67,6 @@ Happen when Invite anyone to group.(by self)
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 13:NOTIFIED_INVITE_INTO_GROUP
 Happen when someone invited you to group.<br>
@@ -82,7 +79,6 @@ Or when someone invited other in Group that you joined.<br>
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 14:LEAVE_GROUP
 Happen when you leave.
@@ -92,7 +88,6 @@ Happen when you leave.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 15:NOTIFIED_LEAVE_GROUP
 Happen when anyone leave from group that you joined.
@@ -102,7 +97,6 @@ Happen when anyone leave from group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 16:ACCEPT_GROUP_INVITATION
 Happen when you join to group.
@@ -112,7 +106,6 @@ Happen when you join to group.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 17:NOTIFIED_ACCEPT_GROUP_INVITATION
 Happen when someone join to group that you joined.
@@ -122,7 +115,6 @@ Happen when someone join to group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 18:KICKOUT_FROM_GROUP
 Happen when you kickout someone.
@@ -132,7 +124,6 @@ Happen when you kickout someone.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 19:NOTIFIED_KICKOUT_FROM_GROUP
 Happen when someone kickouted in group that you joined.
@@ -142,7 +133,6 @@ Happen when someone kickouted in group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 20:CREATE_ROOM
 | Type | Value | Note |
@@ -150,7 +140,6 @@ Happen when someone kickouted in group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 21:INVITE_INTO_ROOM
 | Type | Value | Note |
@@ -158,7 +147,6 @@ Happen when someone kickouted in group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 22:NOTIFIED_INVITE_INTO_ROOM
 | Type | Value | Note |
@@ -166,7 +154,6 @@ Happen when someone kickouted in group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 23:LEAVE_ROOM
 | Type | Value | Note |
@@ -174,7 +161,6 @@ Happen when someone kickouted in group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 24:NOTIFIED_LEAVE_ROOM
 | Type | Value | Note |
@@ -182,7 +168,6 @@ Happen when someone kickouted in group that you joined.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 25:SEND_MESSAGE
 Happen when Send Message.(by self)
@@ -213,7 +198,6 @@ Not verified but sometimes delay(?).
 |param1|'u406682701b0d659deXXXXXXXXXXXXXXX'|gid/mid|
 |param2|'219'|AnnounceID|
 |param3|'c' |c="Created", d="Deleted"|
-|message|None||
 
 ## 31:CANCEL_INVITATION_GROUP
 | Type | Value | Note |
@@ -221,7 +205,6 @@ Not verified but sometimes delay(?).
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 32:NOTIFIED_CANCEL_INVITATION_GROUP
 | Type | Value | Note |
@@ -229,7 +212,6 @@ Not verified but sometimes delay(?).
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 34:REJECT_GROUP_INVITATION
 | Type | Value | Note |
@@ -237,7 +219,6 @@ Not verified but sometimes delay(?).
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 35:NOTIFIED_REJECT_GROUP_INVITATION
 | Type | Value | Note |
@@ -245,7 +226,6 @@ Not verified but sometimes delay(?).
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 40:SEND_CHAT_CHECKED
 Happen when you read message.
@@ -255,7 +235,6 @@ Happen when you read message.
 |param1|'u406682701b0d659deXXXXXXXXXXXXXXX'|gid/mid/roomid(Read at)|
 |param2|'7649592103475'|LatestMessageID(Old Messages in same place be read too)|
 |param3|'0' | ? |
-|message|None||
 
 ## 41:SEND_CHAT_REMOVED
 | Type | Value | Note |
@@ -263,7 +242,6 @@ Happen when you read message.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 50:NOTIFIED_RECEIVED_CALL
 | Type | Value | Note |
@@ -271,8 +249,6 @@ Happen when you read message.
 |param1|||
 |param2|||
 |param3|||
-|message|||
-
 
 ## 51:CANCEL_CALL
 | Type | Value | Note |
@@ -280,7 +256,6 @@ Happen when you read message.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 55:NOTIFIED_READ_MESSAGE
 Happen when someone read your message.
@@ -290,7 +265,6 @@ Happen when someone read your message.
 |param1|'u406682701b0d659deXXXXXXXXXXXXXXX'|gid/mid/roomid(Read at)|
 |param2|'u406682701b0d659deXXXXXXXXXXXXXXX'|mid(Read user)|
 |param3|'7652603206585'| MessageID |
-|message|None||
 
 ## 62:FRIEND_REQUEST_ACCEPTED
 | Type | Value | Note |
@@ -298,7 +272,6 @@ Happen when someone read your message.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 69:UPDATE_GROUPPREFERENCE
 | Type | Value | Note |
@@ -306,7 +279,6 @@ Happen when someone read your message.
 |param1|||
 |param2|||
 |param3|||
-|message|||
 
 ## 88:NOTIFIED_FRIEND_REQUEST
 | Type | Value | Note |
@@ -314,4 +286,3 @@ Happen when someone read your message.
 |param1|||
 |param2|||
 |param3|||
-|message|||
