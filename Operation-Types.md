@@ -72,9 +72,9 @@ Or when someone invited other in Group that you joined.<br>
  
 | Type | Value | Note |
 |:---:|:-------:|:------:|
-|param1|||
-|param2|||
-|param3|||
+|param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|groupId|
+|param2|'u406682701b0d659de02e00XXXXXXXXXX'|inviter(made invite)|
+|param3|['uef4ba361792688e594dfc9XXXXXXXXXX']|invitee(got invite)|
 
 ## 14:LEAVE_GROUP
 Happen when you leave.
@@ -90,8 +90,8 @@ Happen when anyone leave from group that you joined.
 
 | Type | Value | Note |
 |:---:|:-------:|:------:|
-|param1|||
-|param2|||
+|param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|groupId|
+|param2|'uef4ba361792688e594dfc9XXXXXXXXXX'|userMid|
 |param3|||
 
 ## 16:ACCEPT_GROUP_INVITATION
