@@ -1,7 +1,3 @@
-# List
-[0 END_OF_OPERATION](#0:END_OF_OPERATION)  
-[2:NOTIFIED_UPDATE_PROFILE](#2:NOTIFIED_UPDATE_PROFILE)
-
 ## 0:END_OF_OPERATION
 Operation End (No parameters)
  
@@ -11,7 +7,7 @@ When Friend Profile Updated.
 | Type | Value | Note |
 |:---:|:-----:|:-----:|
 |param1|'u2268852ba9a80e13dXXXXXXXXXXXXXXX'|mid|
-|param2|'16'|?|
+|param2|'16'| Type(?)|
 |param3|'{}' |?|
 
 ## 5:NOTIFIED_ADD_CONTACT
@@ -37,27 +33,27 @@ Happen when Create Group(by self)
  
 | Type | Value | Note |
 |:---:|:-------:|:------:|
-|param1|||
-|param2|||
-|param3|||
+|param1|'cce853243eef0a1ebbaca26XXXXXXXXXX'|createdGroupId|
+|param2|None||
+|param3|None||
 
 ## 10:UPDATE_GROUP
 Happen when Group Update(by self)
  
 | Type | Value | Note |
 |:---:|:-------:|:------:|
-|param1|||
-|param2|||
-|param3|||
+|param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|updatedGroupId|
+|param2|'1'|updateType(1=Name,2=Picture)|
+|param3|None||
 
 ## 11:NOTIFIED_UPDATE_GROUP
 Happen when Group Updated
  
 | Type | Value | Note |
 |:---:|:-------:|:------:|
-|param1|||
-|param2|||
-|param3|||
+|param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|updatedGroupId|
+|param2|'u406682701b0d659de02e00XXXXXXXXXX'|updatedUserMid|
+|param3|'1'|updateType(1=Name,2=Picture)|
 
 ## 12:INVITE_INTO_GROUP
 Happen when Invite anyone to group.(by self)
