@@ -43,7 +43,7 @@ Happen when Group Update(by self)
 | Type | Value | Note |
 |:---:|:-------:|:------:|
 |param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|updatedGroupId|
-|param2|'1'|updateType(1=Name,2=Picture)|
+|param2|'1'|updateType(1=Name,2=Picture,4=UrlPrevent)|
 |param3|None||
 
 ## 11:NOTIFIED_UPDATE_GROUP
@@ -53,7 +53,7 @@ Happen when Group Updated
 |:---:|:-------:|:------:|
 |param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|updatedGroupId|
 |param2|'u406682701b0d659de02e00XXXXXXXXXX'|updatedUserMid|
-|param3|'1'|updateType(1=Name,2=Picture)|
+|param3|'1'|updateType(1=Name,2=Picture,4=UrlPrevent)|
 
 ## 12:INVITE_INTO_GROUP
 Happen when Invite anyone to group.(by self)
@@ -74,7 +74,7 @@ Or when someone invited other in Group that you joined.<br>
 |:---:|:-------:|:------:|
 |param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|groupId|
 |param2|'u406682701b0d659de02e00XXXXXXXXXX'|inviter(made invite)|
-|param3|['uef4ba361792688e594dfc9XXXXXXXXXX']|invitee(got invite)|
+|param3|['uef4ba361792688e594dfc9XXXXXXXXXX']|invitee(got invite list)|
 
 ## 14:LEAVE_GROUP
 Happen when you leave.
@@ -126,9 +126,9 @@ Happen when someone kickouted in group that you joined.
 
 | Type | Value | Note |
 |:---:|:-------:|:------:|
-|param1|||
-|param2|||
-|param3|||
+|param1|'c1a2ac5e38fb50f9ad82dc2XXXXXXXXXX'|groupId|
+|param2|'uef4ba361792688e594dfc9XXXXXXXXXX'|kickerMid|
+|param3|'uef4ba361792688e594dfc8XXXXXXXXXX'|gotKickMid|
 
 ## 20:CREATE_ROOM
 | Type | Value | Note |
