@@ -19,3 +19,7 @@
 |messageRelationType|0||
 |readCount|None||
 |relatedMessageServiceCode|None||
+
+## Note
+You can send any contentMetadata with any keys and any values.  
+It is useful when you making bots with multiple accounts.
