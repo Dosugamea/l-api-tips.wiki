@@ -2,12 +2,12 @@
 |Key|Value|Note|
 |:---:|:---:|:---:|
 |displayName|'New_Bot'|str UserName|
-|phoneticName|None|?|
-|displayNameOverridden|False|?|
+|phoneticName|None|str staticName|
+|displayNameOverridden|False|bool usingStaticName or not|
 |statusMessage|'Chino lover'|str MoodMessage|
 |picturePath|'/0hSSCICNTTDHx-MCEzlBdzK...'|str ProfilePicturePath|
 |videoProfile|None|str videoProfile|
-|musicProfile|'{"name":"Day dream cafe"...'|str musicProfile|
+|musicProfile|'{"name":"Day dream cafe"...'|str json musicProfile|
 |thumbnailUrl|None|?|
 |mid|'u406682701b0d6...'|str mid|
 |createdTime|1508166684637|int unixtime when added Contact|
