@@ -2,9 +2,9 @@
 |Key|Value|Note|
 |:---:|:---:|:---:|
 |displayName|'New_Bot'|str UserName|
-|phoneticName|None|?|
+|phoneticName|None|str staticName(unused)|
 |statusMessage|'Hello'|str MoodMessage|
-|thumbnailUrl|None|?|
+|thumbnailUrl|None|(unused)|
 |picturePath|'/0hs4R9Jdh1LBt...'|str PicturePath|
 |pictureStatus|'0hs4R9Jdh1LBt...'|str PicturePath|
 |musicProfile|'{"id":"mt0000...'|str musicProfile|
